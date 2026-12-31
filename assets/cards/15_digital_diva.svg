@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_15" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D81159"/>
+      <stop offset="100%" stop-color="#FF5D8F"/>
+    </linearGradient>
+    <pattern id="dots_15" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_15)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_15)"/>
+  
+      <!-- Glowing Ring Light Halo Behind Head -->
+      <circle cx="180" cy="204" r="124" fill="none" stroke="#FFF4DC" stroke-width="24" opacity="0.92"/>
+      <circle cx="180" cy="204" r="136" fill="none" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="180" cy="204" r="112" fill="none" stroke="#1B1624" stroke-width="5"/>
+      <!-- Glamorous voluminous hair -->
+      <ellipse cx="180" cy="224" rx="88" ry="96" fill="#2B143D" stroke="#1B1624" stroke-width="6"/>
+      <!-- Golden Tiara Crown -->
+      <polygon points="134,132 146,84 180,114 214,84 226,132" fill="#FFB703" stroke="#1B1624" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="180" cy="112" r="9" fill="#00F5D4" stroke="#1B1624" stroke-width="3"/>
+      <!-- Diva Face -->
+      <ellipse cx="180" cy="212" rx="62" ry="68" fill="#F2B88C" stroke="#1B1624" stroke-width="6"/>
+      <!-- Iconic Cat-Eye Star Sunglasses -->
+      <polygon points="110,188 172,196 164,228 118,224" fill="#9B5DE5" stroke="#FFE66D" stroke-width="5" stroke-linejoin="round"/>
+      <polygon points="250,188 188,196 196,228 242,224" fill="#9B5DE5" stroke="#FFE66D" stroke-width="5" stroke-linejoin="round"/>
+      <line x1="170" y1="204" x2="190" y2="204" stroke="#FFE66D" stroke-width="5"/>
+      <!-- Bold Crimson Glam Lips -->
+      <path d="M158,248 Q180,264 202,248 Q180,240 158,248 Z" fill="#E63946" stroke="#1B1624" stroke-width="4"/>
+      <!-- Gold Hoop Earrings -->
+      <circle cx="114" cy="236" r="18" fill="none" stroke="#FFB703" stroke-width="7"/>
+      <circle cx="246" cy="236" r="18" fill="none" stroke="#FFB703" stroke-width="7"/>
+      <!-- Glam shoulders + sparkling smartphone -->
+      <path d="M84,442 C92,324 268,324 276,442 Z" fill="#00B4D8" stroke="#1B1624" stroke-width="6"/>
+      <rect x="242" y="304" width="64" height="106" rx="14" fill="#FFB703" stroke="#1B1624" stroke-width="6" transform="rotate(14 274 357)"/>
+      <circle cx="268" cy="332" r="10" fill="#1B1624"/>
+      <path d="M48,64 Q48,84 68,84 Q48,84 48,104 Q48,84 28,84 Q48,84 48,64 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M314,70 Q314,92 336,92 Q314,92 314,114 Q314,92 292,92 Q314,92 314,70 Z" fill="#00F5D4" stroke="#1B1624" stroke-width="2"/><path d="M54,342 Q54,360 72,360 Q54,360 54,378 Q54,360 36,360 Q54,360 54,342 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M308,246 Q308,262 324,262 Q308,262 308,278 Q308,262 292,262 Q308,262 308,246 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

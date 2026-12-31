@@ -12,27 +12,19 @@
   <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FF758F" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FF758F" opacity="0.32"/>
   <rect width="360" height="480" fill="url(#dots_24)"/>
   
-      <!-- Low Battery Icon floating above -->
       <rect x="118" y="54" width="114" height="52" rx="10" fill="#1D2038" stroke="#FFF4DC" stroke-width="5"/>
       <rect x="232" y="68" width="14" height="24" rx="4" fill="#FFF4DC"/>
       <rect x="128" y="64" width="22" height="32" rx="4" fill="#E63946"/>
-      <!-- Tilted Candle Burning at BOTH Ends -->
       <g transform="rotate(-24 180 278)">
-        <!-- Left flame -->
         <path d="M52,278 Q12,248 22,278 Q12,308 52,278 Z" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
         <ellipse cx="42" cy="278" rx="16" ry="11" fill="#FFE66D"/>
-        <!-- Right flame -->
         <path d="M308,278 Q348,248 338,278 Q348,308 308,278 Z" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
         <ellipse cx="318" cy="278" rx="16" ry="11" fill="#FFE66D"/>
-        <!-- Wicks -->
         <line x1="52" y1="278" x2="72" y2="278" stroke="#1B1624" stroke-width="6"/>
         <line x1="288" y1="278" x2="308" y2="278" stroke="#1B1624" stroke-width="6"/>
-        <!-- Candle body -->
         <rect x="70" y="242" width="220" height="72" rx="14" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
-        <!-- Dripping wax -->
         <path d="M96,314 Q104,352 118,314 M222,314 Q234,358 248,314" fill="#FFF4DC" stroke="#1B1624" stroke-width="5"/>
       </g>
-      <!-- Desk surface -->
       <rect x="28" y="388" width="304" height="68" rx="12" fill="#8D5524" stroke="#1B1624" stroke-width="6"/>
       <path d="M58,140 Q58,156 74,156 Q58,156 58,172 Q58,156 42,156 Q58,156 58,140 Z" fill="#FFB703" stroke="#1B1624" stroke-width="2"/><path d="M302,136 Q302,152 318,152 Q302,152 302,168 Q302,152 286,152 Q302,152 302,136 Z" fill="#FF758F" stroke="#1B1624" stroke-width="2"/>
     

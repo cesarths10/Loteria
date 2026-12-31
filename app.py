@@ -490,7 +490,7 @@ def render_login_screen(room: LoteriaRoom, uris: Dict[int, str]) -> None:
         """
         <div class="login-banner">
           <h1>🎴 TEAM LOTERÍA 2026</h1>
-          <p>RPA • AI Agents • Data &amp; BI • Colombia 🇨🇴 • Guatemala 🇬🇹 • USA 🇺🇸</p>
+          <p>RPA • AI Agents • Data &amp; BI • Colombia 🇨🇴 • Mexico 🇲🇽 • Guatemala 🇬🇹 • USA 🇺🇸</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -551,7 +551,7 @@ def render_login_screen(room: LoteriaRoom, uris: Dict[int, str]) -> None:
         )
 
     # Fun little 6-card art teaser strip below login
-    teaser_ids = [1, 2, 25, 27, 31, 13]
+    teaser_ids = [1, 2, 25, 26, 31, 13]
     tcols = st.columns(len(teaser_ids))
     for col, cid in zip(tcols, teaser_ids):
         c = CARDS_BY_ID[cid]

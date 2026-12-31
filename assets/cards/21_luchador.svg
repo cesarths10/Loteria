@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_21" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C1121F"/>
+      <stop offset="100%" stop-color="#E63946"/>
+    </linearGradient>
+    <pattern id="dots_21" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_21)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFB703" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_21)"/>
+  
+      <!-- Billowing Royal Gold Cape -->
+      <path d="M68,268 L26,456 L334,456 L292,268 Z" fill="#FFB703" stroke="#1B1624" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Flexing Heroic Shoulders & Arms -->
+      <path d="M74,316 C38,292 38,216 74,198 C98,212 96,262 114,274" fill="#E8A87C" stroke="#1B1624" stroke-width="6"/>
+      <path d="M286,316 C322,292 322,216 286,198 C262,212 264,262 246,274" fill="#E8A87C" stroke="#1B1624" stroke-width="6"/>
+      <!-- Broad Chest + Championship Belt -->
+      <path d="M100,262 L260,262 L242,438 L118,438 Z" fill="#E8A87C" stroke="#1B1624" stroke-width="6"/>
+      <rect x="114" y="384" width="132" height="44" rx="10" fill="#1D3557" stroke="#1B1624" stroke-width="5"/>
+      <ellipse cx="180" cy="406" rx="34" ry="22" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <!-- Iconic Lucha Libre Mask -->
+      <ellipse cx="180" cy="176" rx="76" ry="92" fill="#00B4D8" stroke="#1B1624" stroke-width="7"/>
+      <!-- Gold Eagle/Flame Mask Trim -->
+      <polygon points="180,86 154,144 122,126 144,174 180,152 216,174 238,126 206,144" fill="#FFB703" stroke="#1B1624" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Red Eye Patches + Fierce Determined Eyes -->
+      <ellipse cx="148" cy="178" rx="26" ry="18" fill="#D62828" stroke="#FFB703" stroke-width="4"/>
+      <ellipse cx="212" cy="178" rx="26" ry="18" fill="#D62828" stroke="#FFB703" stroke-width="4"/>
+      <ellipse cx="148" cy="178" rx="15" ry="9" fill="#FFF" stroke="#1B1624" stroke-width="3"/>
+      <circle cx="148" cy="178" r="5" fill="#1B1624"/>
+      <ellipse cx="212" cy="178" rx="15" ry="9" fill="#FFF" stroke="#1B1624" stroke-width="3"/>
+      <circle cx="212" cy="178" r="5" fill="#1B1624"/>
+      <!-- Chin opening + Confident Hero Grin -->
+      <ellipse cx="180" cy="232" rx="34" ry="24" fill="#E8A87C" stroke="#FFB703" stroke-width="4"/>
+      <path d="M158,230 Q180,248 202,230 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="4"/>
+      <path d="M52,68 Q52,86 70,86 Q52,86 52,104 Q52,86 34,86 Q52,86 52,68 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M308,68 Q308,86 326,86 Q308,86 308,104 Q308,86 290,86 Q308,86 308,68 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M64,400 Q64,414 78,414 Q64,414 64,428 Q64,414 50,414 Q64,414 64,400 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M298,400 Q298,414 312,414 Q298,414 298,428 Q298,414 284,414 Q298,414 298,400 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

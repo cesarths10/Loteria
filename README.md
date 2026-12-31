@@ -1,10 +1,10 @@
 # 🎴 Team Lotería 2026
 
-A multiplayer, voice-first **Team Lotería** built with Streamlit for 10–12 concurrent players across **USA, Guatemala, and Colombia** — featuring humorous Dev, RPA, AI Agent, Data/BI, Millennial/Gen-Z pop culture, and regional flavor cards.
+A multiplayer, voice-first **Team Lotería** built with Streamlit for 10–12 concurrent players across **USA, Guatemala, Colombia, and Mexico** — featuring humorous Dev, RPA, AI Agent, Data/BI, Millennial/Gen-Z pop culture, and regional flavor cards.
 
 ## Features (v1.0)
 - **Lightweight Login & Host Controls:** Shared Team Passcode + Nickname + custom Bean Marker (`🫘 ☕ 🤖 📊 🥑 🦜 🔥 🌮 💀 ⭐`) + separate Host/Caller PIN. Refreshing mid-game recovers your exact board and placed beans.
-- **36 Short-Title Cards:** 1–2 word punchy titles (*The Developer, AI Agent, Tinto, Quetzal, El Jefe, The Email, Chigüiro, Prod Fire*, etc.) with humorous artwork and optional 1-line Host *dichos*.
+- **36 Short-Title Cards:** 1–2 word punchy titles (*The Developer, AI Agent, Botzy, Hacker, Bender, Digital Diva, 1 on 1, Axolotl, Elote, Torta, Pyramid, Mariachi, Piñata, Luchador, Tinto, Quetzal, El Jefe*, etc.) with humorous artwork and optional 1-line Host *dichos*.
 - **Fast Manual Dealing + Chaos Auto-Timer:** Rapid-click **"Deal Next Card"** for audible MS Teams chaos, or turn on server-synced Auto-Deal (**Chill 8s / Fast 5s / Chaos 3s / Unhinged 2s**).
 - **Casual vs. Hardcore Mode:**
   - **Casual:** Shows a sleek sliver of the **previous 2 cards** peeking behind the full top card.

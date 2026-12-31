@@ -12,30 +12,24 @@
   <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#4CC9F0" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#4CC9F0" opacity="0.32"/>
   <rect width="360" height="480" fill="url(#dots_23)"/>
   
-      <!-- Hypno concentric rings -->
       <circle cx="180" cy="228" r="150" fill="none" stroke="#4CC9F0" stroke-width="14" stroke-dasharray="28 16"/>
       <circle cx="180" cy="228" r="118" fill="none" stroke="#FFE66D" stroke-width="10" stroke-dasharray="20 14"/>
-      <!-- Headphones -->
       <path d="M88,218 A92,92 0 0,1 272,218" fill="none" stroke="#00F5D4" stroke-width="14"/>
       <rect x="66" y="196" width="28" height="62" rx="12" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
       <rect x="266" y="196" width="28" height="62" rx="12" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
-      <!-- Pink Brain -->
       <g fill="#FF8FA3" stroke="#1B1624" stroke-width="6">
         <circle cx="136" cy="212" r="54"/>
         <circle cx="224" cy="212" r="54"/>
         <circle cx="180" cy="176" r="52"/>
         <ellipse cx="180" cy="252" rx="78" ry="48"/>
       </g>
-      <!-- Spiral hypnotized eyes -->
       <circle cx="148" cy="228" r="24" fill="#FFF4DC" stroke="#1B1624" stroke-width="5"/>
       <circle cx="148" cy="228" r="14" fill="none" stroke="#F72585" stroke-width="5"/>
       <circle cx="148" cy="228" r="5" fill="#1B1624"/>
       <circle cx="212" cy="228" r="24" fill="#FFF4DC" stroke="#1B1624" stroke-width="5"/>
       <circle cx="212" cy="228" r="14" fill="none" stroke="#4CC9F0" stroke-width="5"/>
       <circle cx="212" cy="228" r="5" fill="#1B1624"/>
-      <!-- Goofy happy tongue -->
       <path d="M164,268 Q180,284 196,268" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
-      <!-- Floating hearts & mini frog icon -->
       <circle cx="72" cy="368" r="24" fill="#38B000" stroke="#1B1624" stroke-width="5"/>
       <circle cx="62" cy="348" r="9" fill="#38B000" stroke="#1B1624" stroke-width="4"/>
       <circle cx="82" cy="348" r="9" fill="#38B000" stroke="#1B1624" stroke-width="4"/>

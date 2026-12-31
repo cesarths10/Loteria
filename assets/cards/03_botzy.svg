@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_03" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0077B6"/>
+      <stop offset="100%" stop-color="#00B4D8"/>
+    </linearGradient>
+    <pattern id="dots_03" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_03)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_03)"/>
+  
+      <!-- Superhero red cape billowing -->
+      <path d="M126,238 C52,256 34,334 54,394 C110,368 156,374 180,352 C204,374 250,368 306,394 C326,334 308,256 234,238 Z" fill="#E63946" stroke="#1B1624" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Glowing Antenna -->
+      <line x1="180" y1="76" x2="180" y2="118" stroke="#1B1624" stroke-width="7"/>
+      <circle cx="180" cy="64" r="16" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <!-- Sleek rounded mascot head -->
+      <rect x="96" y="114" width="168" height="118" rx="42" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <!-- Ear pods -->
+      <rect x="74" y="152" width="22" height="44" rx="10" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <rect x="264" y="152" width="22" height="44" rx="10" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <!-- Glowing visor face -->
+      <rect x="114" y="136" width="132" height="72" rx="24" fill="#14213D" stroke="#1B1624" stroke-width="5"/>
+      <!-- Happy cyan digital winking/smiling eyes -->
+      <circle cx="152" cy="166" r="14" fill="#00F5D4"/>
+      <circle cx="156" cy="162" r="5" fill="#FFF"/>
+      <path d="M194,168 Q208,150 222,168" fill="none" stroke="#00F5D4" stroke-width="8" stroke-linecap="round"/>
+      <path d="M164,192 Q180,204 196,192" fill="none" stroke="#FFE66D" stroke-width="5" stroke-linecap="round"/>
+      <!-- Mascot body with gold bolt emblem -->
+      <rect x="118" y="242" width="124" height="116" rx="34" fill="#90E0EF" stroke="#1B1624" stroke-width="6"/>
+      <circle cx="180" cy="298" r="32" fill="#14213D" stroke="#1B1624" stroke-width="5"/>
+      <polygon points="184,274 166,302 180,302 174,324 196,294 182,294" fill="#FFB703" stroke="#1B1624" stroke-width="3"/>
+      <!-- Waving arms -->
+      <path d="M116,274 C76,262 66,226 84,210" fill="none" stroke="#FFF4DC" stroke-width="20" stroke-linecap="round"/>
+      <path d="M116,274 C76,262 66,226 84,210" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
+      <path d="M244,274 C284,262 294,226 276,210" fill="none" stroke="#FFF4DC" stroke-width="20" stroke-linecap="round"/>
+      <path d="M244,274 C284,262 294,226 276,210" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
+      <!-- Rocket hover boost underneath -->
+      <path d="M150,362 L180,434 L210,362 Z" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <path d="M164,362 L180,408 L196,362 Z" fill="#E63946"/>
+      <path d="M56,79 Q56,96 73,96 Q56,96 56,113 Q56,96 39,96 Q56,96 56,79 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M308,90 Q308,108 326,108 Q308,108 308,126 Q308,108 290,108 Q308,108 308,90 Z" fill="#00F5D4" stroke="#1B1624" stroke-width="2"/><path d="M70,404 Q70,418 84,418 Q70,418 70,432 Q70,418 56,418 Q70,418 70,404 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M298,399 Q298,414 313,414 Q298,414 298,429 Q298,414 283,414 Q298,414 298,399 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

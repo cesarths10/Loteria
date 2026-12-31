@@ -12,23 +12,16 @@
   <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#90E0EF" opacity="0.32"/>
   <rect width="360" height="480" fill="url(#dots_35)"/>
   
-      <!-- Green Straw -->
       <line x1="196" y1="36" x2="174" y2="210" stroke="#2EC4B6" stroke-width="20" stroke-linecap="round"/>
       <line x1="196" y1="36" x2="174" y2="210" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
-      <!-- Dome Lid -->
       <path d="M96,158 C104,96 256,96 264,158 Z" fill="#E0FBFC" opacity="0.88" stroke="#1B1624" stroke-width="6"/>
-      <!-- Tall Clear Cup -->
       <polygon points="94,160 266,160 238,432 122,432" fill="#6F4E37" stroke="#1B1624" stroke-width="7" stroke-linejoin="round"/>
-      <!-- Creamy Oat Milk Swirls -->
       <path d="M104,230 C148,198 208,268 256,222 L248,308 C200,342 152,286 112,324 Z" fill="#FFF4DC" opacity="0.9"/>
       <path d="M116,356 C164,330 202,384 242,358 L236,426 L124,426 Z" fill="#C68B59"/>
-      <!-- Chunky Ice Cubes -->
       <rect x="116" y="176" width="44" height="44" rx="8" fill="#E0FBFC" opacity="0.88" stroke="#1B1624" stroke-width="4" transform="rotate(-10 138 198)"/>
       <rect x="174" y="180" width="46" height="44" rx="8" fill="#E0FBFC" opacity="0.88" stroke="#1B1624" stroke-width="4" transform="rotate(12 197 202)"/>
       <rect x="148" y="232" width="42" height="42" rx="8" fill="#E0FBFC" opacity="0.82" stroke="#1B1624" stroke-width="4" transform="rotate(6 169 253)"/>
-      <!-- Rim -->
       <rect x="86" y="148" width="188" height="22" rx="10" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
-      <!-- Frosty condensation drops -->
       <circle cx="80" cy="252" r="9" fill="#90E0EF" stroke="#1B1624" stroke-width="3"/>
       <circle cx="282" cy="276" r="10" fill="#90E0EF" stroke="#1B1624" stroke-width="3"/>
       <path d="M56,92 Q56,108 72,108 Q56,108 56,124 Q56,108 40,108 Q56,108 56,92 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M308,100 Q308,118 326,118 Q308,118 308,136 Q308,118 290,118 Q308,118 308,100 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M58,372 Q58,386 72,386 Q58,386 58,400 Q58,386 44,386 Q58,386 58,372 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M302,375 Q302,390 317,390 Q302,390 302,405 Q302,390 287,390 Q302,390 302,375 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/>

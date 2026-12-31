@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_33" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0096C7"/>
+      <stop offset="100%" stop-color="#2A9D8F"/>
+    </linearGradient>
+    <pattern id="dots_33" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_33)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_33)"/>
+  
+      <!-- Wooden Elote Stick -->
+      <rect x="168" y="346" width="24" height="106" rx="8" fill="#DDA15E" stroke="#1B1624" stroke-width="6"/>
+      <!-- Husk leaves peeled back -->
+      <path d="M148,358 C92,354 68,298 92,262 C112,298 134,322 162,334 Z" fill="#52B788" stroke="#1B1624" stroke-width="5"/>
+      <path d="M212,358 C268,354 292,298 268,262 C248,298 226,322 198,334 Z" fill="#52B788" stroke="#1B1624" stroke-width="5"/>
+      <!-- Plump Golden Roasted Corn Cob -->
+      <rect x="116" y="76" width="128" height="278" rx="60" fill="#FFB703" stroke="#1B1624" stroke-width="7"/>
+      <!-- Kernel Texture Grid -->
+      <g stroke="#E07A00" stroke-width="3" opacity="0.7">
+        <line x1="146" y1="90" x2="146" y2="342"/>
+        <line x1="180" y1="80" x2="180" y2="348"/>
+        <line x1="214" y1="90" x2="214" y2="342"/>
+        <line x1="120" y1="134" x2="240" y2="134"/>
+        <line x1="118" y1="172" x2="242" y2="172"/>
+        <line x1="118" y1="210" x2="242" y2="210"/>
+        <line x1="118" y1="248" x2="242" y2="248"/>
+        <line x1="120" y1="286" x2="240" y2="286"/>
+      </g>
+      <!-- Generous Dripping White Crema & Crumbled Cotija Cheese -->
+      <path d="M118,154 C118,92 242,92 242,154 C244,210 228,262 214,232 C200,264 186,282 174,242 C158,278 134,264 132,220 C120,238 116,192 118,154 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="5"/>
+      <!-- Red Chili Powder / Tajín Dusting & Salsa Drizzle -->
+      <g fill="#D62828">
+        <circle cx="152" cy="142" r="5"/><circle cx="182" cy="126" r="6"/><circle cx="208" cy="148" r="5"/>
+        <circle cx="166" cy="176" r="6"/><circle cx="198" cy="186" r="5"/><circle cx="144" cy="196" r="5"/>
+        <circle cx="180" cy="212" r="6"/><circle cx="214" cy="166" r="4"/><circle cx="156" cy="118" r="4"/>
+      </g>
+      <path d="M132,162 Q180,146 226,172 Q178,196 136,214" fill="none" stroke="#E63946" stroke-width="7" stroke-linecap="round"/>
+      <!-- Juicy Lime Wedge floating beside it -->
+      <path d="M248,378 A48,48 0 0,0 332,344 Z" fill="#2D6A4F" stroke="#1B1624" stroke-width="5"/>
+      <path d="M258,372 A38,38 0 0,0 322,346 Z" fill="#9EF01A" stroke="#1B1624" stroke-width="3"/>
+      <path d="M56,86 Q56,104 74,104 Q56,104 56,122 Q56,104 38,104 Q56,104 56,86 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M308,100 Q308,118 326,118 Q308,118 308,136 Q308,118 290,118 Q308,118 308,100 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M66,371 Q66,386 81,386 Q66,386 66,401 Q66,386 51,386 Q66,386 66,371 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

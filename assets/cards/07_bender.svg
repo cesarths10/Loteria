@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_07" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B2D42"/>
+      <stop offset="100%" stop-color="#4A4E69"/>
+    </linearGradient>
+    <pattern id="dots_07" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_07)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFB703" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_07)"/>
+  
+      <!-- Cigar smoke clouds -->
+      <g fill="#FFF4DC" opacity="0.72" stroke="#1B1624" stroke-width="3">
+        <circle cx="288" cy="212" r="18"/>
+        <circle cx="308" cy="184" r="24"/>
+        <circle cx="292" cy="148" r="22"/>
+      </g>
+      <!-- Antenna -->
+      <line x1="180" y1="54" x2="180" y2="112" stroke="#1B1624" stroke-width="8"/>
+      <circle cx="180" cy="48" r="14" fill="#ADB5BD" stroke="#1B1624" stroke-width="5"/>
+      <!-- Shiny Cylindrical Metal Head -->
+      <path d="M116,154 A64,54 0 0,1 244,154 L244,284 L116,284 Z" fill="#ADB5BD" stroke="#1B1624" stroke-width="7"/>
+      <rect x="128" y="138" width="22" height="140" fill="#DEE2E6" opacity="0.7"/>
+      <!-- Classic Recessed Visor + Square-Pupil Yellow Eyes (squinting attitude!) -->
+      <rect x="104" y="168" width="152" height="58" rx="28" fill="#1B1624" stroke="#1B1624" stroke-width="6"/>
+      <circle cx="148" cy="197" r="24" fill="#FFF3B0" stroke="#1B1624" stroke-width="4"/>
+      <circle cx="212" cy="197" r="24" fill="#FFF3B0" stroke="#1B1624" stroke-width="4"/>
+      <!-- Half-lidded smug eyelids -->
+      <rect x="122" y="170" width="52" height="18" fill="#ADB5BD" stroke="#1B1624" stroke-width="3"/>
+      <rect x="186" y="170" width="52" height="18" fill="#ADB5BD" stroke="#1B1624" stroke-width="3"/>
+      <rect x="142" y="192" width="12" height="12" fill="#1B1624"/>
+      <rect x="206" y="192" width="12" height="12" fill="#1B1624"/>
+      <!-- Metallic Grate Teeth Smile -->
+      <rect x="132" y="236" width="96" height="34" rx="10" fill="#FFF4DC" stroke="#1B1624" stroke-width="5"/>
+      <g stroke="#1B1624" stroke-width="3">
+        <line x1="156" y1="236" x2="156" y2="270"/>
+        <line x1="180" y1="236" x2="180" y2="270"/>
+        <line x1="204" y1="236" x2="204" y2="270"/>
+        <line x1="132" y1="253" x2="228" y2="253"/>
+      </g>
+      <!-- Classic Cigar tilted out of mouth -->
+      <g transform="rotate(-12 246 254)">
+        <rect x="214" y="246" width="66" height="16" rx="6" fill="#8D5524" stroke="#1B1624" stroke-width="4"/>
+        <rect x="272" y="246" width="12" height="16" rx="3" fill="#E63946" stroke="#1B1624" stroke-width="3"/>
+      </g>
+      <!-- Metal Torso + Chest Door -->
+      <path d="M98,284 L262,284 L244,442 L116,442 Z" fill="#8D99AE" stroke="#1B1624" stroke-width="7"/>
+      <rect x="128" y="308" width="104" height="106" rx="10" fill="#ADB5BD" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="216" cy="362" r="9" fill="#FFB703" stroke="#1B1624" stroke-width="4"/>
+      <!-- Shiny metal arms on hips -->
+      <path d="M104,312 C56,334 56,386 112,402" fill="none" stroke="#ADB5BD" stroke-width="22" stroke-linecap="round"/>
+      <path d="M104,312 C56,334 56,386 112,402" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
+      <path d="M256,312 C304,334 304,386 248,402" fill="none" stroke="#ADB5BD" stroke-width="22" stroke-linecap="round"/>
+      <path d="M256,312 C304,334 304,386 248,402" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
+      <path d="M58,92 Q58,108 74,108 Q58,108 58,124 Q58,108 42,108 Q58,108 58,92 Z" fill="#FFB703" stroke="#1B1624" stroke-width="2"/><path d="M62,242 Q62,256 76,256 Q62,256 62,270 Q62,256 48,256 Q62,256 62,242 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>
