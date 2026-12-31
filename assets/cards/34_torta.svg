@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
   <defs>
     <linearGradient id="bg_34" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#D62828"/>
+      <stop offset="0%" stop-color="#9E2A2B"/>
       <stop offset="100%" stop-color="#F77F00"/>
     </linearGradient>
     <pattern id="dots_34" width="12" height="12" patternUnits="userSpaceOnUse">
@@ -9,30 +9,32 @@
     </pattern>
   </defs>
   <rect width="360" height="480" fill="url(#bg_34)"/>
-  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.28"/>
   <rect width="360" height="480" fill="url(#dots_34)"/>
   
-      <!-- Decorative Plate -->
-      <ellipse cx="180" cy="364" rx="152" ry="68" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
-      <ellipse cx="180" cy="364" rx="126" ry="48" fill="#00B4D8" opacity="0.28"/>
-      <!-- Bottom Toasted Bolillo Bun -->
-      <path d="M52,312 L308,312 C300,368 256,386 180,386 C104,386 60,368 52,312 Z" fill="#DDA15E" stroke="#1B1624" stroke-width="7"/>
-      <!-- Juicy Layers: Carnitas/Milanesa + Melted Queso + Tomato + Avocado + Jalapeño! -->
-      <rect x="48" y="274" width="264" height="44" rx="18" fill="#8D5524" stroke="#1B1624" stroke-width="6"/>
-      <path d="M48,274 L312,274 L296,304 L256,282 L214,312 L172,282 L128,310 L86,282 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="4"/>
-      <ellipse cx="122" cy="256" rx="58" ry="20" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
-      <ellipse cx="238" cy="256" rx="58" ry="20" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
-      <!-- Lush Avocado Slices -->
-      <ellipse cx="104" cy="232" rx="46" ry="18" fill="#52B788" stroke="#1B1624" stroke-width="5"/>
-      <ellipse cx="180" cy="226" rx="52" ry="20" fill="#38B000" stroke="#1B1624" stroke-width="5"/>
-      <ellipse cx="256" cy="232" rx="46" ry="18" fill="#52B788" stroke="#1B1624" stroke-width="5"/>
-      <!-- Crusty Domed Golden Top Bolillo Bun with classic center split -->
-      <path d="M46,220 C56,118 304,118 314,220 Z" fill="#F4A261" stroke="#1B1624" stroke-width="7"/>
-      <path d="M110,162 Q180,144 250,162" fill="none" stroke="#B5651D" stroke-width="9" stroke-linecap="round"/>
-      <!-- Pickled Jalapeño + Toothpick crowning the top -->
-      <line x1="180" y1="68" x2="180" y2="142" stroke="#DDA15E" stroke-width="7" stroke-linecap="round"/>
-      <circle cx="180" cy="96" r="22" fill="#2D6A4F" stroke="#1B1624" stroke-width="5"/>
-      <circle cx="180" cy="96" r="10" fill="#9EF01A" stroke="#1B1624" stroke-width="3"/>
-      <path d="M56,78 Q56,96 74,96 Q56,96 56,114 Q56,96 38,96 Q56,96 56,78 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M308,86 Q308,104 326,104 Q308,104 308,122 Q308,104 290,104 Q308,104 308,86 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M56,410 Q56,424 70,424 Q56,424 56,438 Q56,424 42,424 Q56,424 56,410 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M308,409 Q308,424 323,424 Q308,424 308,439 Q308,424 293,424 Q308,424 308,409 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/>
+      <!-- Decorative Mexican Talavera Plate -->
+      <ellipse cx="180" cy="368" rx="156" ry="66" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <ellipse cx="180" cy="368" rx="130" ry="46" fill="#00B4D8" opacity="0.25"/>
+      <!-- Bottom Oblong Crusty Bolillo/Telera Roll -->
+      <path d="M28,314 L332,314 C324,368 274,386 180,386 C86,386 36,368 28,314 Z" fill="#DDA15E" stroke="#1B1624" stroke-width="7"/>
+      <!-- Refried Bean Layer + Crispy Golden Milanesa / Carnitas -->
+      <rect x="34" y="298" width="292" height="20" rx="8" fill="#582F0E" stroke="#1B1624" stroke-width="4"/>
+      <rect x="28" y="264" width="304" height="38" rx="16" fill="#B5651D" stroke="#1B1624" stroke-width="6"/>
+      <!-- Melted Stringy White Oaxaca Cheese -->
+      <path d="M36,266 L324,266 L306,294 L268,274 L224,302 L180,274 L136,300 L92,274 L56,294 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="4"/>
+      <!-- Sliced Red Tomato & Fresh Green Avocado Fans -->
+      <ellipse cx="106" cy="248" rx="56" ry="16" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
+      <ellipse cx="254" cy="248" rx="56" ry="16" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
+      <ellipse cx="92" cy="226" rx="48" ry="16" fill="#38B000" stroke="#1B1624" stroke-width="5"/>
+      <ellipse cx="180" cy="222" rx="56" ry="18" fill="#52B788" stroke="#1B1624" stroke-width="5"/>
+      <ellipse cx="268" cy="226" rx="48" ry="16" fill="#38B000" stroke="#1B1624" stroke-width="5"/>
+      <!-- Oblong Tapered Golden Telera/Bolillo Top Bread with Classic Double Telera Ridges! -->
+      <path d="M26,214 C46,128 314,128 334,214 Z" fill="#F4A261" stroke="#1B1624" stroke-width="7"/>
+      <path d="M118,144 C126,174 126,192 114,212" fill="none" stroke="#B5651D" stroke-width="8" stroke-linecap="round"/>
+      <path d="M242,144 C234,174 234,192 246,212" fill="none" stroke="#B5651D" stroke-width="8" stroke-linecap="round"/>
+      <!-- Whole Pickled Green Jalapeño Perched Beside It -->
+      <path d="M148,112 C164,84 218,86 230,114 C210,126 168,126 148,112 Z" fill="#2D6A4F" stroke="#1B1624" stroke-width="5"/>
+      <path d="M228,110 Q242,96 250,104" fill="none" stroke="#52B788" stroke-width="6" stroke-linecap="round"/>
+      <path d="M54,78 Q54,96 72,96 Q54,96 54,114 Q54,96 36,96 Q54,96 54,78 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M308,86 Q308,104 326,104 Q308,104 308,122 Q308,104 290,104 Q308,104 308,86 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M56,410 Q56,424 70,424 Q56,424 56,438 Q56,424 42,424 Q56,424 56,410 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M308,409 Q308,424 323,424 Q308,424 308,439 Q308,424 293,424 Q308,424 308,409 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/>
     
 </svg>

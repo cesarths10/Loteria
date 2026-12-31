@@ -9,17 +9,14 @@
     </pattern>
   </defs>
   <rect width="360" height="480" fill="url(#bg_27)"/>
-  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#90E0EF" opacity="0.32"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#90E0EF" opacity="0.28"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#90E0EF" opacity="0.28"/>
   <rect width="360" height="480" fill="url(#dots_27)"/>
   
-      <!-- Underwater bubbles & lotus/lily fronds -->
       <path d="M24,480 Q46,380 86,348 M336,480 Q314,380 274,348" fill="none" stroke="#2EC4B6" stroke-width="18" stroke-linecap="round"/>
       <circle cx="72" cy="112" r="14" fill="#CAF0F8" opacity="0.65" stroke="#1B1624" stroke-width="3"/>
       <circle cx="294" cy="96" r="18" fill="#CAF0F8" opacity="0.65" stroke="#1B1624" stroke-width="3"/>
       <circle cx="272" cy="144" r="10" fill="#CAF0F8" opacity="0.65" stroke="#1B1624" stroke-width="3"/>
-      <!-- Curving Pink Tail Fin -->
       <path d="M180,356 C248,376 286,426 244,448 C196,466 138,426 146,368 Z" fill="#FF8FA3" stroke="#1B1624" stroke-width="6"/>
-      <!-- Fluffy Frilly Coral Gill Fronds (Left 3 + Right 3) -->
       <g fill="#FF4D6D" stroke="#1B1624" stroke-width="5">
         <ellipse cx="78" cy="164" rx="44" ry="18" transform="rotate(24 78 164)"/>
         <ellipse cx="64" cy="204" rx="46" ry="18" transform="rotate(4 64 204)"/>
@@ -28,23 +25,17 @@
         <ellipse cx="296" cy="204" rx="46" ry="18" transform="rotate(-4 296 204)"/>
         <ellipse cx="282" cy="244" rx="42" ry="17" transform="rotate(20 282 244)"/>
       </g>
-      <!-- Chubby Cute Body & Little Paws -->
       <ellipse cx="180" cy="336" rx="64" ry="72" fill="#FFB3C6" stroke="#1B1624" stroke-width="6"/>
       <ellipse cx="116" cy="326" rx="22" ry="14" transform="rotate(-24 116 326)" fill="#FFB3C6" stroke="#1B1624" stroke-width="5"/>
       <ellipse cx="244" cy="326" rx="22" ry="14" transform="rotate(24 244 326)" fill="#FFB3C6" stroke="#1B1624" stroke-width="5"/>
-      <!-- Big Round Happy Axolotl Head -->
       <ellipse cx="180" cy="212" rx="86" ry="74" fill="#FFC2D1" stroke="#1B1624" stroke-width="7"/>
-      <!-- Rosy Cheeks -->
       <ellipse cx="122" cy="228" rx="16" ry="10" fill="#FF758F" opacity="0.65"/>
       <ellipse cx="238" cy="228" rx="16" ry="10" fill="#FF758F" opacity="0.65"/>
-      <!-- Sparkling Sweet Eyes -->
       <circle cx="144" cy="202" r="15" fill="#1B1624"/>
       <circle cx="139" cy="197" r="5" fill="#FFF"/>
       <circle cx="216" cy="202" r="15" fill="#1B1624"/>
       <circle cx="211" cy="197" r="5" fill="#FFF"/>
-      <!-- Iconic Wide Serene Axolotl Smile -->
       <path d="M148,236 Q180,260 212,236" fill="none" stroke="#1B1624" stroke-width="6" stroke-linecap="round"/>
-      <!-- Tiny Lotus Flower Crown -->
       <path d="M156,140 Q180,104 204,140 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="4"/>
       <path d="M56,296 Q56,312 72,312 Q56,312 56,328 Q56,312 40,312 Q56,312 56,296 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M306,302 Q306,318 322,318 Q306,318 306,334 Q306,318 290,318 Q306,318 306,302 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M180,60 Q180,78 198,78 Q180,78 180,96 Q180,78 162,78 Q180,78 180,60 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/>
     

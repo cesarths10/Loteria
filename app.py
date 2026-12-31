@@ -7,7 +7,7 @@ from typing import Any, Dict, List
 
 import streamlit as st
 
-from cards import CARDS_BY_ID, DECK, load_all_card_data_uris
+from cards import CARDS_BY_ID, DECK, get_deck_fingerprint, load_all_card_data_uris
 from components.loteria_board import loteria_board
 from game_state import AUTO_SPEED_OPTIONS, BEAN_OPTIONS, LoteriaRoom
 
@@ -25,7 +25,7 @@ def get_room() -> LoteriaRoom:
 
 
 @st.cache_resource
-def get_card_uris() -> Dict[int, str]:
+def get_card_uris(fingerprint: str) -> Dict[int, str]:
     return load_all_card_data_uris()
 
 
@@ -704,7 +704,7 @@ def render_victory_screen(room: LoteriaRoom, snap: Dict[str, Any], uris: Dict[in
 def main() -> None:
     inject_global_css()
     room = get_room()
-    uris = get_card_uris()
+    uris = get_card_uris(get_deck_fingerprint())
 
     if not st.session_state.get("authed"):
         render_login_screen(room, uris)

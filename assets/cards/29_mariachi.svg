@@ -9,20 +9,17 @@
     </pattern>
   </defs>
   <rect width="360" height="480" fill="url(#bg_29)"/>
-  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFB703" opacity="0.32"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFB703" opacity="0.28"/>
   <rect width="360" height="480" fill="url(#dots_29)"/>
   
-      <!-- Musical Notes Bursting -->
       <g fill="#FFE66D" stroke="#1B1624" stroke-width="4">
         <circle cx="64" cy="108" r="14"/><rect x="74" y="54" width="8" height="54"/>
         <circle cx="294" cy="104" r="14"/><rect x="304" y="50" width="8" height="54"/>
       </g>
-      <!-- Embroidered Black & Gold Charro Sombrero -->
       <ellipse cx="180" cy="176" rx="146" ry="50" fill="#1B1624" stroke="#FFB703" stroke-width="7"/>
       <ellipse cx="180" cy="176" rx="124" ry="36" fill="none" stroke="#FFB703" stroke-width="6" stroke-dasharray="12 10"/>
       <path d="M114,164 C118,86 242,86 246,164 Z" fill="#1B1624" stroke="#FFB703" stroke-width="6"/>
       <path d="M126,154 Q180,170 234,154" fill="none" stroke="#E63946" stroke-width="10"/>
-      <!-- Crossed Golden Trumpet -->
       <g transform="rotate(-26 180 318)">
         <rect x="66" y="308" width="184" height="18" rx="6" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
         <polygon points="244,308 294,274 294,358 244,326" fill="#FFE66D" stroke="#1B1624" stroke-width="5" stroke-linejoin="round"/>
@@ -30,7 +27,6 @@
         <rect x="158" y="290" width="10" height="22" fill="#FFF4DC" stroke="#1B1624" stroke-width="3"/>
         <rect x="176" y="290" width="10" height="22" fill="#FFF4DC" stroke="#1B1624" stroke-width="3"/>
       </g>
-      <!-- Rich Warm Mariachi Guitar / Vihuela -->
       <g transform="rotate(24 180 318)">
         <rect x="168" y="182" width="24" height="126" rx="5" fill="#6D4C3D" stroke="#1B1624" stroke-width="5"/>
         <ellipse cx="180" cy="316" rx="52" ry="44" fill="#F4A261" stroke="#1B1624" stroke-width="6"/>
@@ -38,7 +34,6 @@
         <circle cx="180" cy="322" r="22" fill="#1B1624" stroke="#FFB703" stroke-width="4"/>
         <rect x="152" y="376" width="56" height="12" rx="4" fill="#1B1624"/>
       </g>
-      <!-- Festive Red Charro Bowtie -->
       <polygon points="180,224 146,204 146,244" fill="#E63946" stroke="#1B1624" stroke-width="4"/>
       <polygon points="180,224 214,204 214,244" fill="#E63946" stroke="#1B1624" stroke-width="4"/>
       <circle cx="180" cy="224" r="10" fill="#FFB703" stroke="#1B1624" stroke-width="4"/>

@@ -9,21 +9,43 @@
     </pattern>
   </defs>
   <rect width="360" height="480" fill="url(#bg_30)"/>
-  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.28"/>
   <rect width="360" height="480" fill="url(#dots_30)"/>
   
-      <ellipse cx="180" cy="256" rx="154" ry="158" fill="#FFF4DC" stroke="#1B1624" stroke-width="7"/>
-      <ellipse cx="180" cy="256" rx="134" ry="138" fill="#2A9D8F" stroke="#1B1624" stroke-width="5"/>
-      <ellipse cx="136" cy="186" rx="58" ry="44" fill="#FFFDF7" stroke="#1B1624" stroke-width="5"/>
-      <circle cx="232" cy="188" r="46" fill="#7F1D1D" stroke="#1B1624" stroke-width="5"/>
-      <circle cx="222" cy="180" r="7" fill="#B91C1C"/><circle cx="242" cy="196" r="7" fill="#B91C1C"/>
-      <circle cx="106" cy="282" r="44" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
-      <rect x="130" y="318" width="136" height="38" rx="14" fill="#B5651D" stroke="#1B1624" stroke-width="5" transform="rotate(-8 198 337)"/>
-      <ellipse cx="256" cy="276" rx="26" ry="50" fill="#FB8500" stroke="#1B1624" stroke-width="5" transform="rotate(20 256 276)"/>
-      <ellipse cx="104" cy="218" rx="26" ry="42" fill="#38B000" stroke="#1B1624" stroke-width="5" transform="rotate(-24 104 218)"/>
-      <ellipse cx="106" cy="222" rx="16" ry="26" fill="#9EF01A"/>
-      <path d="M138,242 C136,204 218,200 226,242 C232,276 196,294 166,284 C140,280 136,262 138,242 Z" fill="#FFFFFF" stroke="#1B1624" stroke-width="5"/>
-      <circle cx="182" cy="246" r="22" fill="#FFB703" stroke="#1B1624" stroke-width="4"/>
+      <!-- Grand Oval Ceramic Platter -->
+      <ellipse cx="180" cy="252" rx="158" ry="164" fill="#FFF4DC" stroke="#1B1624" stroke-width="7"/>
+      <ellipse cx="180" cy="252" rx="136" ry="142" fill="#2A9D8F" stroke="#1B1624" stroke-width="5"/>
+      <!-- Fluffy White Rice Mound -->
+      <ellipse cx="132" cy="176" rx="56" ry="44" fill="#FFFFFF" stroke="#1B1624" stroke-width="5"/>
+      <!-- Clay Cazuela of Red Beans -->
+      <circle cx="234" cy="180" r="46" fill="#9E2A2B" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="234" cy="180" r="36" fill="#6A040F"/>
+      <ellipse cx="222" cy="172" rx="8" ry="5" fill="#BC4749"/>
+      <ellipse cx="246" cy="186" rx="8" ry="5" fill="#BC4749"/>
+      <ellipse cx="228" cy="194" rx="7" ry="4" fill="#BC4749"/>
+      <!-- Grilled Golden Arepa -->
+      <circle cx="102" cy="284" r="42" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <line x1="80" y1="276" x2="124" y2="276" stroke="#B5651D" stroke-width="4" stroke-linecap="round"/>
+      <line x1="80" y1="292" x2="124" y2="292" stroke="#B5651D" stroke-width="4" stroke-linecap="round"/>
+      <!-- Crispy Scored Chicharrón Strip -->
+      <g transform="rotate(-8 198 344)">
+        <rect x="122" y="324" width="146" height="40" rx="14" fill="#C87528" stroke="#1B1624" stroke-width="5"/>
+        <line x1="152" y1="324" x2="152" y2="364" stroke="#1B1624" stroke-width="4"/>
+        <line x1="184" y1="324" x2="184" y2="364" stroke="#1B1624" stroke-width="4"/>
+        <line x1="216" y1="324" x2="216" y2="364" stroke="#1B1624" stroke-width="4"/>
+        <line x1="244" y1="324" x2="244" y2="364" stroke="#1B1624" stroke-width="4"/>
+      </g>
+      <!-- Caramelized Sweet Plantain (Tajada) -->
+      <ellipse cx="262" cy="274" rx="24" ry="52" fill="#FB8500" stroke="#1B1624" stroke-width="5" transform="rotate(18 262 274)"/>
+      <ellipse cx="262" cy="274" rx="12" ry="34" fill="#FFE66D" transform="rotate(18 262 274)"/>
+      <!-- Fresh Avocado Half with Brown Pit -->
+      <ellipse cx="96" cy="216" rx="28" ry="44" fill="#2D6A4F" stroke="#1B1624" stroke-width="5" transform="rotate(-24 96 216)"/>
+      <ellipse cx="98" cy="218" rx="20" ry="34" fill="#9EF01A" transform="rotate(-24 98 218)"/>
+      <circle cx="102" cy="226" r="11" fill="#6D4C3D" stroke="#1B1624" stroke-width="3"/>
+      <!-- Heroic Sunny-Side-Up Fried Egg Centerpiece -->
+      <path d="M134,242 C132,202 222,198 228,242 C234,278 198,298 166,288 C138,284 132,262 134,242 Z" fill="#FFFFFF" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="182" cy="246" r="24" fill="#FFB703" stroke="#1B1624" stroke-width="4"/>
+      <circle cx="175" cy="238" r="6" fill="#FFF4DC"/>
       <path d="M48,56 Q48,74 66,74 Q48,74 48,92 Q48,74 30,74 Q48,74 48,56 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M314,64 Q314,82 332,82 Q314,82 314,100 Q314,82 296,82 Q314,82 314,64 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M54,409 Q54,424 69,424 Q54,424 54,439 Q54,424 39,424 Q54,424 54,409 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M308,404 Q308,420 324,420 Q308,420 308,436 Q308,420 292,420 Q308,420 308,404 Z" fill="#90E0EF" stroke="#1B1624" stroke-width="2"/>
     
 </svg>

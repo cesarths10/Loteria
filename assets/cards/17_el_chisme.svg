@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
   <defs>
     <linearGradient id="bg_17" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#D81159"/>
+      <stop offset="0%" stop-color="#C9184A"/>
       <stop offset="100%" stop-color="#FF5D8F"/>
     </linearGradient>
     <pattern id="dots_17" width="12" height="12" patternUnits="userSpaceOnUse">
@@ -9,33 +9,46 @@
     </pattern>
   </defs>
   <rect width="360" height="480" fill="url(#bg_17)"/>
-  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.28"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.28"/>
   <rect width="360" height="480" fill="url(#dots_17)"/>
   
-      <circle cx="180" cy="112" r="46" fill="#FFE66D" stroke="#1B1624" stroke-width="5"/>
-      <circle cx="164" cy="112" r="7" fill="#1B1624"/>
-      <circle cx="180" cy="112" r="7" fill="#1B1624"/>
-      <circle cx="196" cy="112" r="7" fill="#1B1624"/>
-      <polygon points="64,192 54,152 94,174" fill="#8D99AE" stroke="#1B1624" stroke-width="5"/>
-      <polygon points="148,192 158,152 118,174" fill="#8D99AE" stroke="#1B1624" stroke-width="5"/>
-      <ellipse cx="106" cy="224" rx="58" ry="48" fill="#B8C0CC" stroke="#1B1624" stroke-width="6"/>
-      <ellipse cx="86" cy="220" rx="22" ry="15" fill="#2B2D42"/>
-      <ellipse cx="128" cy="220" rx="22" ry="15" fill="#2B2D42"/>
-      <circle cx="92" cy="218" r="8" fill="#FFF"/><circle cx="95" cy="218" r="4" fill="#1B1624"/>
-      <circle cx="132" cy="218" r="8" fill="#FFF"/><circle cx="135" cy="218" r="4" fill="#1B1624"/>
-      <polygon points="212,192 202,152 242,174" fill="#8D99AE" stroke="#1B1624" stroke-width="5"/>
-      <polygon points="296,192 306,152 266,174" fill="#8D99AE" stroke="#1B1624" stroke-width="5"/>
-      <ellipse cx="254" cy="224" rx="58" ry="48" fill="#B8C0CC" stroke="#1B1624" stroke-width="6"/>
-      <ellipse cx="232" cy="220" rx="22" ry="15" fill="#2B2D42"/>
-      <ellipse cx="274" cy="220" rx="22" ry="15" fill="#2B2D42"/>
-      <circle cx="228" cy="218" r="8" fill="#FFF"/><circle cx="225" cy="218" r="4" fill="#1B1624"/>
-      <circle cx="268" cy="218" r="8" fill="#FFF"/><circle cx="265" cy="218" r="4" fill="#1B1624"/>
-      <polygon points="34,358 54,268 172,268 162,358" fill="#2EC4B6" stroke="#1B1624" stroke-width="6"/>
-      <polygon points="198,358 188,268 306,268 326,358" fill="#FFB703" stroke="#1B1624" stroke-width="6"/>
-      <path d="M58,366 L122,366 L112,418 L68,418 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="5"/>
-      <path d="M238,366 L302,366 L292,418 L248,418 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="5"/>
-      <ellipse cx="90" cy="422" rx="44" ry="10" fill="#FFE66D" stroke="#1B1624" stroke-width="4"/>
-      <ellipse cx="270" cy="422" rx="44" ry="10" fill="#90E0EF" stroke="#1B1624" stroke-width="4"/>
-      <path d="M50,67 Q50,82 65,82 Q50,82 50,97 Q50,82 35,82 Q50,82 50,67 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M312,70 Q312,86 328,86 Q312,86 312,102 Q312,86 296,86 Q312,86 312,70 Z" fill="#90E0EF" stroke="#1B1624" stroke-width="2"/>
+      <!-- Dramatic Gossip Bubble Above -->
+      <path d="M126,56 L234,56 Q256,56 256,80 L256,116 Q256,138 234,138 L194,138 L180,158 L166,138 L126,138 Q104,138 104,116 L104,80 Q104,56 126,56 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="6"/>
+      <circle cx="152" cy="97" r="9" fill="#E63946"/>
+      <circle cx="180" cy="97" r="9" fill="#E63946"/>
+      <circle cx="208" cy="97" r="9" fill="#E63946"/>
+      <!-- Left Raccoon Leaning In -->
+      <g transform="rotate(8 106 230)">
+        <polygon points="62,188 52,148 94,170" fill="#8D99AE" stroke="#1B1624" stroke-width="5"/>
+        <polygon points="146,188 156,148 114,170" fill="#8D99AE" stroke="#1B1624" stroke-width="5"/>
+        <ellipse cx="104" cy="222" rx="58" ry="48" fill="#CED4DA" stroke="#1B1624" stroke-width="6"/>
+        <ellipse cx="84" cy="218" rx="22" ry="15" fill="#2B2D42"/>
+        <ellipse cx="126" cy="218" rx="22" ry="15" fill="#2B2D42"/>
+        <circle cx="92" cy="216" r="8" fill="#FFF"/><circle cx="96" cy="216" r="4" fill="#1B1624"/>
+        <circle cx="132" cy="216" r="8" fill="#FFF"/><circle cx="136" cy="216" r="4" fill="#1B1624"/>
+        <ellipse cx="110" cy="242" rx="16" ry="10" fill="#FFF4DC" stroke="#1B1624" stroke-width="3"/>
+        <circle cx="114" cy="238" r="6" fill="#1B1624"/>
+      </g>
+      <!-- Right Raccoon Leaning In -->
+      <g transform="rotate(-8 254 230)">
+        <polygon points="214,188 204,148 246,170" fill="#8D99AE" stroke="#1B1624" stroke-width="5"/>
+        <polygon points="298,188 308,148 266,170" fill="#8D99AE" stroke="#1B1624" stroke-width="5"/>
+        <ellipse cx="256" cy="222" rx="58" ry="48" fill="#CED4DA" stroke="#1B1624" stroke-width="6"/>
+        <ellipse cx="234" cy="218" rx="22" ry="15" fill="#2B2D42"/>
+        <ellipse cx="276" cy="218" rx="22" ry="15" fill="#2B2D42"/>
+        <circle cx="228" cy="216" r="8" fill="#FFF"/><circle cx="224" cy="216" r="4" fill="#1B1624"/>
+        <circle cx="268" cy="216" r="8" fill="#FFF"/><circle cx="264" cy="216" r="4" fill="#1B1624"/>
+        <ellipse cx="250" cy="242" rx="16" ry="10" fill="#FFF4DC" stroke="#1B1624" stroke-width="3"/>
+        <circle cx="246" cy="238" r="6" fill="#1B1624"/>
+      </g>
+      <!-- Open Glowing Side-Chat Laptops -->
+      <polygon points="32,356 52,272 170,272 158,356" fill="#2EC4B6" stroke="#1B1624" stroke-width="6"/>
+      <polygon points="202,356 190,272 308,272 328,356" fill="#FFB703" stroke="#1B1624" stroke-width="6"/>
+      <!-- Steaming Porcelain Teacup ("Spilling the Tea") Center Foreground -->
+      <path d="M132,358 L228,358 L212,424 L148,424 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <path d="M222,370 C248,370 248,408 216,408" fill="none" stroke="#1B1624" stroke-width="6"/>
+      <ellipse cx="180" cy="428" rx="64" ry="13" fill="#90E0EF" stroke="#1B1624" stroke-width="5"/>
+      <path d="M168,348 Q160,324 174,312 M192,348 Q200,324 188,310" fill="none" stroke="#FFF4DC" stroke-width="5" stroke-linecap="round"/>
+      <path d="M48,71 Q48,86 63,86 Q48,86 48,101 Q48,86 33,86 Q48,86 48,71 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M312,70 Q312,86 328,86 Q312,86 312,102 Q312,86 296,86 Q312,86 312,70 Z" fill="#90E0EF" stroke="#1B1624" stroke-width="2"/>
     
 </svg>

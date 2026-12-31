@@ -3,9 +3,10 @@
 from __future__ import annotations
 
 import base64
+import hashlib
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, List
+from typing import Dict, List, Optional
 
 
 @dataclass(frozen=True)
@@ -87,22 +88,42 @@ def _fallback_svg_data_uri(card: LoteriaCard) -> str:
     return f"data:image/svg+xml;base64,{encoded}"
 
 
+def _resolve_card_asset(slug: str) -> Optional[Path]:
+    for ext in ("webp", "png", "svg"):
+        p = ASSETS_DIR / f"{slug}.{ext}"
+        if p.exists():
+            return p
+    return None
+
+
+def get_deck_fingerprint() -> str:
+    """Fast cache-busting signature so Streamlit Cloud reloads art whenever cards change."""
+    h = hashlib.sha256()
+    for card in DECK:
+        asset = _resolve_card_asset(card.slug)
+        if asset is not None:
+            st_info = asset.stat()
+            h.update(f"{card.id}:{card.slug}:{asset.name}:{st_info.st_size}:{int(st_info.st_mtime)}|".encode())
+        else:
+            h.update(f"{card.id}:{card.slug}:missing|".encode())
+    return h.hexdigest()[:16]
+
+
 def load_all_card_data_uris() -> Dict[int, str]:
-    """Load all 36 compressed WebP cards into memory as data URIs."""
+    """Load all 36 compressed cards into memory as data URIs."""
     uris: Dict[int, str] = {}
     for card in DECK:
-        webp_path = ASSETS_DIR / f"{card.slug}.webp"
-        png_path = ASSETS_DIR / f"{card.slug}.png"
-        svg_path = ASSETS_DIR / f"{card.slug}.svg"
-        if webp_path.exists():
-            raw = webp_path.read_bytes()
-            uris[card.id] = "data:image/webp;base64," + base64.b64encode(raw).decode("ascii")
-        elif png_path.exists():
-            raw = png_path.read_bytes()
-            uris[card.id] = "data:image/png;base64," + base64.b64encode(raw).decode("ascii")
-        elif svg_path.exists():
-            raw = svg_path.read_bytes()
-            uris[card.id] = "data:image/svg+xml;base64," + base64.b64encode(raw).decode("ascii")
-        else:
+        asset = _resolve_card_asset(card.slug)
+        if asset is None:
             uris[card.id] = _fallback_svg_data_uri(card)
+            continue
+        raw = asset.read_bytes()
+        ext = asset.suffix.lower()
+        if ext == ".webp":
+            mime = "image/webp"
+        elif ext == ".png":
+            mime = "image/png"
+        else:
+            mime = "image/svg+xml"
+        uris[card.id] = f"data:{mime};base64," + base64.b64encode(raw).decode("ascii")
     return uris

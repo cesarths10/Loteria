@@ -1,41 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
   <defs>
     <linearGradient id="bg_06" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#E76F51"/>
-      <stop offset="100%" stop-color="#F4A261"/>
+      <stop offset="0%" stop-color="#9E2A2B"/>
+      <stop offset="100%" stop-color="#E76F51"/>
     </linearGradient>
     <pattern id="dots_06" width="12" height="12" patternUnits="userSpaceOnUse">
       <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
     </pattern>
   </defs>
   <rect width="360" height="480" fill="url(#bg_06)"/>
-  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFB703" opacity="0.28"/>
   <rect width="360" height="480" fill="url(#dots_06)"/>
   
-      <rect x="226" y="64" width="96" height="220" rx="10" fill="#2B2D42" stroke="#1B1624" stroke-width="6"/>
-      <rect x="242" y="88" width="64" height="18" rx="4" fill="#E63946" stroke="#1B1624" stroke-width="3"/>
-      <rect x="242" y="118" width="64" height="18" rx="4" fill="#FFB703" stroke="#1B1624" stroke-width="3"/>
-      <rect x="242" y="148" width="64" height="18" rx="4" fill="#E63946" stroke="#1B1624" stroke-width="3"/>
-      <path d="M18,320 Q28,175 72,222 Q86,108 140,185 Q176,82 224,176 Q278,104 304,205 Q344,162 346,320 Z" fill="#D62828" stroke="#1B1624" stroke-width="6"/>
-      <path d="M44,320 Q68,210 112,248 Q144,150 192,226 Q238,162 278,242 Q312,216 324,320 Z" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
-      <ellipse cx="155" cy="296" rx="58" ry="64" fill="#F4C067" stroke="#1B1624" stroke-width="6"/>
-      <ellipse cx="98" cy="230" rx="22" ry="44" transform="rotate(14 98 230)" fill="#D99B43" stroke="#1B1624" stroke-width="6"/>
-      <ellipse cx="212" cy="230" rx="22" ry="44" transform="rotate(-14 212 230)" fill="#D99B43" stroke="#1B1624" stroke-width="6"/>
-      <circle cx="155" cy="212" r="56" fill="#F4C067" stroke="#1B1624" stroke-width="6"/>
-      <path d="M98,205 A58,58 0 0,1 212,205" fill="none" stroke="#1D3557" stroke-width="10"/>
-      <rect x="86" y="192" width="18" height="34" rx="7" fill="#2EC4B6" stroke="#1B1624" stroke-width="4"/>
-      <rect x="206" y="192" width="18" height="34" rx="7" fill="#2EC4B6" stroke="#1B1624" stroke-width="4"/>
-      <circle cx="134" cy="204" r="16" fill="#FFF4DC" stroke="#1B1624" stroke-width="4"/>
-      <circle cx="176" cy="204" r="16" fill="#FFF4DC" stroke="#1B1624" stroke-width="4"/>
-      <circle cx="134" cy="204" r="6" fill="#1B1624"/>
-      <circle cx="176" cy="204" r="6" fill="#1B1624"/>
-      <line x1="150" y1="204" x2="160" y2="204" stroke="#1B1624" stroke-width="4"/>
-      <ellipse cx="155" cy="234" rx="28" ry="20" fill="#FFE6B8" stroke="#1B1624" stroke-width="4"/>
-      <ellipse cx="155" cy="226" rx="11" ry="7" fill="#1B1624"/>
-      <path d="M138,242 Q155,254 172,242" fill="none" stroke="#1B1624" stroke-width="4" stroke-linecap="round"/>
-      <rect x="24" y="346" width="312" height="114" rx="12" fill="#8D5524" stroke="#1B1624" stroke-width="6"/>
-      <rect x="206" y="294" width="54" height="58" rx="10" fill="#FFF4DC" stroke="#1B1624" stroke-width="5"/>
-      <path d="M260,308 C280,308 280,336 260,336" fill="none" stroke="#1B1624" stroke-width="6"/>
-      <path d="M222,282 Q216,262 228,252 M242,282 Q248,262 238,248" fill="none" stroke="#FFF4DC" stroke-width="4" stroke-linecap="round"/>
+      <!-- Burning Server Rack Left & Right -->
+      <rect x="236" y="46" width="94" height="240" rx="10" fill="#2B2D42" stroke="#1B1624" stroke-width="6"/>
+      <rect x="250" y="68" width="66" height="18" rx="4" fill="#E63946" stroke="#1B1624" stroke-width="3"/>
+      <rect x="250" y="98" width="66" height="18" rx="4" fill="#FFB703" stroke="#1B1624" stroke-width="3"/>
+      <rect x="250" y="128" width="66" height="18" rx="4" fill="#E63946" stroke="#1B1624" stroke-width="3"/>
+      <circle cx="262" cy="168" r="7" fill="#E63946"/><circle cx="284" cy="168" r="7" fill="#FFB703"/>
+      <!-- Tall Stylized Cartoon Flames Behind Everything -->
+      <path d="M10,360 Q20,165 68,216 Q88,92 146,178 Q186,62 232,166 Q284,88 310,198 Q348,154 352,360 Z" fill="#D62828" stroke="#1B1624" stroke-width="6"/>
+      <path d="M36,360 Q62,216 112,256 Q148,144 196,226 Q244,154 282,240 Q318,210 330,360 Z" fill="#F77F00" stroke="#1B1624" stroke-width="5"/>
+      <path d="M74,360 Q112,262 156,288 Q196,204 242,282 Q278,250 296,360 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="4"/>
+      <!-- Calm Golden Dog Torso + Shirt Collar -->
+      <path d="M78,372 C84,282 216,282 222,372 Z" fill="#2A9D8F" stroke="#1B1624" stroke-width="6"/>
+      <!-- Floppy Ears -->
+      <ellipse cx="90" cy="238" rx="22" ry="48" transform="rotate(14 90 238)" fill="#C98A32" stroke="#1B1624" stroke-width="6"/>
+      <ellipse cx="210" cy="238" rx="22" ry="48" transform="rotate(-14 210 238)" fill="#C98A32" stroke="#1B1624" stroke-width="6"/>
+      <!-- Cute Dog Head -->
+      <circle cx="150" cy="212" r="58" fill="#F4C067" stroke="#1B1624" stroke-width="6"/>
+      <!-- Cute Bowler/Dev Cap on top -->
+      <path d="M112,164 C118,132 182,132 188,164 Z" fill="#1D3557" stroke="#1B1624" stroke-width="5"/>
+      <rect x="98" y="158" width="104" height="14" rx="7" fill="#1D3557" stroke="#1B1624" stroke-width="5"/>
+      <!-- Clear Wide Calm Eyes (spaced nicely!) -->
+      <circle cx="126" cy="202" r="14" fill="#FFF" stroke="#1B1624" stroke-width="4"/>
+      <circle cx="128" cy="202" r="6" fill="#1B1624"/>
+      <circle cx="174" cy="202" r="14" fill="#FFF" stroke="#1B1624" stroke-width="4"/>
+      <circle cx="172" cy="202" r="6" fill="#1B1624"/>
+      <!-- Snout + Totally Fine Smile -->
+      <ellipse cx="150" cy="236" rx="30" ry="22" fill="#FFF0CF" stroke="#1B1624" stroke-width="4"/>
+      <ellipse cx="150" cy="227" rx="12" ry="8" fill="#1B1624"/>
+      <path d="M132,244 Q150,256 168,244" fill="none" stroke="#1B1624" stroke-width="4" stroke-linecap="round"/>
+      <!-- Wooden Desk + Steaming Coffee Mug Held Prominently -->
+      <rect x="20" y="366" width="320" height="92" rx="12" fill="#6D4C3D" stroke="#1B1624" stroke-width="6"/>
+      <rect x="202" y="294" width="66" height="72" rx="12" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <path d="M268,312 C292,312 292,348 268,348" fill="none" stroke="#1B1624" stroke-width="7"/>
+      <path d="M222,282 Q216,258 230,248 M246,282 Q254,258 242,244" fill="none" stroke="#FFF4DC" stroke-width="5" stroke-linecap="round"/>
     
 </svg>

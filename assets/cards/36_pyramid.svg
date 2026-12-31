@@ -9,13 +9,11 @@
     </pattern>
   </defs>
   <rect width="360" height="480" fill="url(#bg_36)"/>
-  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFB703" opacity="0.32"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFB703" opacity="0.28"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFB703" opacity="0.28"/>
   <rect width="360" height="480" fill="url(#dots_36)"/>
   
-      <!-- Radiant Golden Sun Behind Temple -->
       <circle cx="180" cy="146" r="88" fill="#FFB703" stroke="#1B1624" stroke-width="6"/>
       <circle cx="180" cy="146" r="64" fill="#FFE66D"/>
-      <!-- Stepped Mesoamerican Pyramid Tiers -->
       <rect x="134" y="128" width="92" height="44" rx="4" fill="#E9C46A" stroke="#1B1624" stroke-width="6"/>
       <rect x="162" y="144" width="36" height="28" fill="#1B1624"/>
       <rect x="108" y="172" width="144" height="38" fill="#DDA15E" stroke="#1B1624" stroke-width="6"/>
@@ -23,7 +21,6 @@
       <rect x="56" y="252" width="248" height="46" fill="#DDA15E" stroke="#1B1624" stroke-width="6"/>
       <rect x="30" y="298" width="300" height="52" fill="#E9C46A" stroke="#1B1624" stroke-width="6"/>
       <rect x="8" y="350" width="344" height="58" fill="#C98A4B" stroke="#1B1624" stroke-width="6"/>
-      <!-- Iconic Center Grand Staircase -->
       <polygon points="154,172 206,172 238,408 122,408" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
       <g stroke="#1B1624" stroke-width="4">
         <line x1="152" y1="196" x2="208" y2="196"/>
@@ -35,7 +32,6 @@
         <line x1="128" y1="352" x2="232" y2="352"/>
         <line x1="124" y1="378" x2="236" y2="378"/>
       </g>
-      <!-- Lush Jungle / Agave Foreground -->
       <rect x="0" y="406" width="360" height="74" fill="#2D6A4F" stroke="#1B1624" stroke-width="5"/>
       <polygon points="16,440 46,374 76,440" fill="#52B788" stroke="#1B1624" stroke-width="5"/>
       <polygon points="284,440 314,374 344,440" fill="#52B788" stroke="#1B1624" stroke-width="5"/>
