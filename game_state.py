@@ -29,8 +29,8 @@ ROAST_BANNER_DURATION_SEC = 9.0
 AUTO_SPEED_OPTIONS: Dict[str, float] = {
     "Chill (8s)": 8.0,
     "Fast (5s)": 5.0,
-    "Chaos (3s)": 3.0,
-    "Unhinged (2s)": 2.0,
+    "Chaos (2.5s)": 2.5,
+    "Unhinged (1.5s)": 1.5,
 }
 
 
@@ -64,7 +64,7 @@ class LoteriaRoom:
         self.round_id: int = 0
         self.hardcore_mode: bool = False  # False = Casual (2 card slivers), True = Hardcore (top card only)
         self.auto_deal: bool = False
-        self.auto_interval: float = 5.0
+        self.auto_interval: float = 2.5
         self.last_deal_ts: float = 0.0
 
         self.deck_order: List[int] = []

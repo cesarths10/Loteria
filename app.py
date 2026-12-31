@@ -419,7 +419,7 @@ def render_caller_stack_html(snap: Dict[str, Any], uris: Dict[int, str]) -> str:
     timer_html = ""
     if snap["auto_deal"] and status == "playing":
         timer_html = (
-            f'<span class="h-pill gold">⏱️ CHAOS {snap["auto_interval"]:.0f}s '
+            f'<span class="h-pill gold">⏱️ CHAOS {snap["auto_interval"]:g}s '
             f'({snap["time_to_next"]:.1f}s)</span>'
         )
 
@@ -765,7 +765,7 @@ def main() -> None:
         return
 
     # --- MAIN TABLETOP: CALLER STAGE (LEFT) + 4x4 TABLA (RIGHT) ---
-    poll_sec = 0.85 if snap["status"] == "playing" else 2.0
+    poll_sec = 0.65 if snap["status"] == "playing" else 2.0
 
     @st.fragment(run_every=poll_sec)
     def caller_stage_fragment() -> None:
@@ -840,8 +840,8 @@ def main() -> None:
                     t_c1, t_c2 = st.columns([1.25, 1])
                     speed_labels = list(AUTO_SPEED_OPTIONS.keys())
                     cur_speed_idx = next(
-                        (i for i, k in enumerate(speed_labels) if abs(AUTO_SPEED_OPTIONS[k] - live["auto_interval"]) < 0.2),
-                        1,
+                        (i for i, k in enumerate(speed_labels) if abs(AUTO_SPEED_OPTIONS[k] - live["auto_interval"]) < 0.1),
+                        2,
                     )
                     with t_c1:
                         chosen_speed = st.selectbox(
