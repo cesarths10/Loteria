@@ -506,10 +506,10 @@ def render_login_screen(room: LoteriaRoom, uris: Dict[int, str]) -> None:
                 placeholder="Ask the Host on MS Teams",
             )
             display_name = st.text_input(
-                "Your Name",
+                "Nickname",
                 max_chars=24,
-                placeholder="e.g., Cesar, Camila, Mateo...",
-                help="Refreshing mid-game? Enter the exact same name to recover your board and beans!",
+                placeholder="e.g., El Jefe, Intern, Data Wizard, Tinto Boss...",
+                help="Refreshing mid-game? Enter the exact same nickname to recover your board and beans!",
             )
             bean_label = st.selectbox("Choose Your Bean Marker", list(BEAN_OPTIONS.keys()))
             host_pin_input = st.text_input(
@@ -527,7 +527,7 @@ def render_login_screen(room: LoteriaRoom, uris: Dict[int, str]) -> None:
                 if passcode.strip() != TEAM_PASSCODE:
                     st.error("Wrong Team Passcode! Double-check with your Host on Teams.")
                 elif not display_name.strip():
-                    st.error("Please enter your name so everyone knows who yelled ¡LOTERÍA!")
+                    st.error("Please enter a nickname so everyone knows who yelled ¡LOTERÍA!")
                 else:
                     is_host = host_pin_input.strip() == HOST_PIN
                     if host_pin_input.strip() and not is_host:

@@ -3,7 +3,7 @@
 A multiplayer, voice-first **Team Lotería** built with Streamlit for 10–12 concurrent players across **USA, Guatemala, and Colombia** — featuring humorous Dev, RPA, AI Agent, Data/BI, Millennial/Gen-Z pop culture, and regional flavor cards.
 
 ## Features (v1.0)
-- **Lightweight Login & Host Controls:** Shared Team Passcode + Display Name + custom Bean Marker (`🫘 ☕ 🤖 📊 🥑 🦜 🔥 🌮 💀 ⭐`) + separate Host/Caller PIN. Refreshing mid-game recovers your exact board and placed beans.
+- **Lightweight Login & Host Controls:** Shared Team Passcode + Nickname + custom Bean Marker (`🫘 ☕ 🤖 📊 🥑 🦜 🔥 🌮 💀 ⭐`) + separate Host/Caller PIN. Refreshing mid-game recovers your exact board and placed beans.
 - **36 Short-Title Cards:** 1–2 word punchy titles (*The Developer, AI Agent, Tinto, Quetzal, El Jefe, The Email, Chigüiro, Prod Fire*, etc.) with humorous artwork and optional 1-line Host *dichos*.
 - **Fast Manual Dealing + Chaos Auto-Timer:** Rapid-click **"Deal Next Card"** for audible MS Teams chaos, or turn on server-synced Auto-Deal (**Chill 8s / Fast 5s / Chaos 3s / Unhinged 2s**).
 - **Casual vs. Hardcore Mode:**
