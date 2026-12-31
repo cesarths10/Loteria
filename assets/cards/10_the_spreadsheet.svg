@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_10" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#40916C"/>
+    </linearGradient>
+    <pattern id="dots_10" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_10)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_10)"/>
+  
+      <!-- Golden Halo -->
+      <circle cx="180" cy="206" r="130" fill="#FFB703" opacity="0.28"/>
+      <!-- Floating Emerald Monolith -->
+      <rect x="86" y="66" width="188" height="252" rx="16" fill="#2D6A4F" stroke="#1B1624" stroke-width="7"/>
+      <rect x="102" y="84" width="156" height="216" rx="8" fill="#D8F3DC" stroke="#1B1624" stroke-width="5"/>
+      <!-- Header bar -->
+      <rect x="102" y="84" width="156" height="36" rx="6" fill="#38B000" stroke="#1B1624" stroke-width="4"/>
+      <!-- Grid lines -->
+      <g stroke="#2D6A4F" stroke-width="3">
+        <line x1="154" y1="84" x2="154" y2="300"/>
+        <line x1="206" y1="84" x2="206" y2="300"/>
+        <line x1="102" y1="156" x2="258" y2="156"/>
+        <line x1="102" y1="192" x2="258" y2="192"/>
+        <line x1="102" y1="228" x2="258" y2="228"/>
+        <line x1="102" y1="264" x2="258" y2="264"/>
+      </g>
+      <!-- Highlighted cell -->
+      <rect x="154" y="156" width="52" height="36" fill="#FFB703" opacity="0.85" stroke="#1B1624" stroke-width="4"/>
+      <!-- Clouds -->
+      <g fill="#FFF4DC" stroke="#1B1624" stroke-width="5">
+        <circle cx="68" cy="368" r="38"/>
+        <circle cx="118" cy="358" r="44"/>
+        <circle cx="180" cy="368" r="46"/>
+        <circle cx="242" cy="358" r="44"/>
+        <circle cx="294" cy="368" r="38"/>
+        <rect x="44" y="370" width="272" height="44" stroke="none"/>
+      </g>
+      <!-- Tiny worshipping silhouettes holding mugs -->
+      <circle cx="122" cy="414" r="14" fill="#1B1624"/>
+      <path d="M104,462 Q122,424 140,462 Z" fill="#1B1624"/>
+      <circle cx="238" cy="414" r="14" fill="#1B1624"/>
+      <path d="M220,462 Q238,424 256,462 Z" fill="#1B1624"/>
+      <path d="M50,98 Q50,114 66,114 Q50,114 50,130 Q50,114 34,114 Q50,114 50,98 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M312,116 Q312,134 330,134 Q312,134 312,152 Q312,134 294,134 Q312,134 312,116 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M62,257 Q62,270 75,270 Q62,270 62,283 Q62,270 49,270 Q62,270 62,257 Z" fill="#D8F3DC" stroke="#1B1624" stroke-width="2"/><path d="M304,250 Q304,264 318,264 Q304,264 304,278 Q304,264 290,264 Q304,264 304,250 Z" fill="#FFB703" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

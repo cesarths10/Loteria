@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+assets/raw_cards/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_16" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5A189A"/>
+      <stop offset="100%" stop-color="#3C096C"/>
+    </linearGradient>
+    <pattern id="dots_16" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_16)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#C77DFF" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#C77DFF" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_16)"/>
+  
+      <!-- Huge Wall Clock -->
+      <circle cx="262" cy="108" r="58" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <circle cx="262" cy="108" r="46" fill="none" stroke="#9B5DE5" stroke-width="4" stroke-dasharray="6 10"/>
+      <line x1="262" y1="108" x2="262" y2="74" stroke="#1B1624" stroke-width="6" stroke-linecap="round"/>
+      <line x1="262" y1="108" x2="294" y2="122" stroke="#E63946" stroke-width="5" stroke-linecap="round"/>
+      <!-- Skeleton in cozy teal hoodie -->
+      <path d="M88,366 C88,266 244,266 244,366 Z" fill="#2A9D8F" stroke="#1B1624" stroke-width="6"/>
+      <!-- Skull -->
+      <ellipse cx="166" cy="196" rx="58" ry="56" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <rect x="134" y="232" width="64" height="34" rx="10" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <!-- Headphones -->
+      <path d="M104,192 A62,62 0 0,1 228,192" fill="none" stroke="#FFB703" stroke-width="11"/>
+      <rect x="92" y="176" width="22" height="40" rx="8" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
+      <rect x="218" y="176" width="22" height="40" rx="8" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
+      <!-- Hollow eyes -->
+      <circle cx="144" cy="192" r="16" fill="#1B1624"/>
+      <circle cx="188" cy="192" r="16" fill="#1B1624"/>
+      <polygon points="166,208 158,224 174,224" fill="#1B1624"/>
+      <!-- Teeth -->
+      <line x1="150" y1="234" x2="150" y2="264" stroke="#1B1624" stroke-width="4"/>
+      <line x1="166" y1="234" x2="166" y2="264" stroke="#1B1624" stroke-width="4"/>
+      <line x1="182" y1="234" x2="182" y2="264" stroke="#1B1624" stroke-width="4"/>
+      <!-- Cobweb -->
+      <path d="M40,36 L98,94 M40,76 L102,42 M66,36 L66,102" stroke="#FFF4DC" stroke-width="3" opacity="0.6"/>
+      <!-- Desk + Laptop + Cold Coffee -->
+      <rect x="26" y="362" width="308" height="92" rx="12" fill="#495057" stroke="#1B1624" stroke-width="6"/>
+      <polygon points="88,362 112,292 246,292 232,362" fill="#90E0EF" stroke="#1B1624" stroke-width="6"/>
+      <rect x="262" y="318" width="44" height="44" rx="8" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <path d="M58,140 Q58,154 72,154 Q58,154 58,168 Q58,154 44,154 Q58,154 58,140 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M310,225 Q310,240 325,240 Q310,240 310,255 Q310,240 295,240 Q310,240 310,225 Z" fill="#FF8FA3" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

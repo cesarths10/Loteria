@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_12" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0077B6"/>
+      <stop offset="100%" stop-color="#00B4D8"/>
+    </linearGradient>
+    <pattern id="dots_12" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_12)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#90E0EF" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#90E0EF" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_12)"/>
+  
+      <!-- Crown -->
+      <polygon points="132,126 144,68 180,104 216,68 228,126" fill="#FFB703" stroke="#1B1624" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="144" cy="66" r="8" fill="#E63946" stroke="#1B1624" stroke-width="3"/>
+      <circle cx="216" cy="66" r="8" fill="#E63946" stroke="#1B1624" stroke-width="3"/>
+      <!-- Fluffy Cloud -->
+      <g fill="#FFF4DC" stroke="#1B1624" stroke-width="6">
+        <circle cx="96" cy="212" r="56"/>
+        <circle cx="152" cy="166" r="64"/>
+        <circle cx="222" cy="176" r="58"/>
+        <circle cx="268" cy="218" r="50"/>
+        <rect x="92" y="210" width="176" height="58" stroke="none"/>
+      </g>
+      <line x1="88" y1="268" x2="274" y2="268" stroke="#1B1624" stroke-width="6" stroke-linecap="round"/>
+      <!-- Cool shades on cloud -->
+      <rect x="114" y="182" width="56" height="32" rx="8" fill="#141414" stroke="#FFB703" stroke-width="4"/>
+      <rect x="190" y="182" width="56" height="32" rx="8" fill="#141414" stroke="#FFB703" stroke-width="4"/>
+      <line x1="170" y1="194" x2="190" y2="194" stroke="#FFB703" stroke-width="5"/>
+      <path d="M156,232 Q180,250 204,232" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
+      <!-- Raining coins & lightning -->
+      <polygon points="108,292 90,342 114,342 100,394 140,328 116,328" fill="#FFE66D" stroke="#1B1624" stroke-width="4"/>
+      <polygon points="244,292 226,342 250,342 236,394 276,328 252,328" fill="#FFE66D" stroke="#1B1624" stroke-width="4"/>
+      <circle cx="180" cy="322" r="22" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="180" cy="322" r="12" fill="#FFE66D" stroke="#1B1624" stroke-width="3"/>
+      <circle cx="152" cy="396" r="18" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="208" cy="414" r="18" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="72" cy="416" r="16" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="292" cy="408" r="16" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+    
+</svg>

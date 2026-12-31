@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_30" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E76F51"/>
+      <stop offset="100%" stop-color="#F4A261"/>
+    </linearGradient>
+    <pattern id="dots_30" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_30)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_30)"/>
+  
+      <!-- Huge Oval Platter -->
+      <ellipse cx="180" cy="256" rx="154" ry="158" fill="#FFF4DC" stroke="#1B1624" stroke-width="7"/>
+      <ellipse cx="180" cy="256" rx="134" ry="138" fill="#2A9D8F" stroke="#1B1624" stroke-width="5"/>
+      <!-- Rice mound -->
+      <ellipse cx="136" cy="186" rx="58" ry="44" fill="#FFFDF7" stroke="#1B1624" stroke-width="5"/>
+      <!-- Red Beans bowl -->
+      <circle cx="232" cy="188" r="46" fill="#7F1D1D" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="222" cy="180" r="7" fill="#B91C1C"/><circle cx="242" cy="196" r="7" fill="#B91C1C"/>
+      <!-- Golden Arepa -->
+      <circle cx="106" cy="282" r="44" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+      <!-- Crispy Chicharrón strip -->
+      <rect x="130" y="318" width="136" height="38" rx="14" fill="#B5651D" stroke="#1B1624" stroke-width="5" transform="rotate(-8 198 337)"/>
+      <!-- Sweet Plantain (Tajada) -->
+      <ellipse cx="256" cy="276" rx="26" ry="50" fill="#FB8500" stroke="#1B1624" stroke-width="5" transform="rotate(20 256 276)"/>
+      <!-- Sliced Avocado -->
+      <ellipse cx="104" cy="218" rx="26" ry="42" fill="#38B000" stroke="#1B1624" stroke-width="5" transform="rotate(-24 104 218)"/>
+      <ellipse cx="106" cy="222" rx="16" ry="26" fill="#9EF01A"/>
+      <!-- Sunny-Side-Up Fried Egg crowning the center! -->
+      <path d="M138,242 C136,204 218,200 226,242 C232,276 196,294 166,284 C140,280 136,262 138,242 Z" fill="#FFFFFF" stroke="#1B1624" stroke-width="5"/>
+      <circle cx="182" cy="246" r="22" fill="#FFB703" stroke="#1B1624" stroke-width="4"/>
+      <path d="M48,56 Q48,74 66,74 Q48,74 48,92 Q48,74 30,74 Q48,74 48,56 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M314,64 Q314,82 332,82 Q314,82 314,100 Q314,82 296,82 Q314,82 314,64 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M54,409 Q54,424 69,424 Q54,424 54,439 Q54,424 39,424 Q54,424 54,409 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M308,404 Q308,420 324,420 Q308,420 308,436 Q308,420 292,420 Q308,420 308,404 Z" fill="#90E0EF" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

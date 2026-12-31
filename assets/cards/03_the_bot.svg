@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_03" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F06543"/>
+      <stop offset="100%" stop-color="#F4A261"/>
+    </linearGradient>
+    <pattern id="dots_03" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_03)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFE66D" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFE66D" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_03)"/>
+  
+      <path d="M35,115 C90,75 270,75 325,115" fill="none" stroke="#00B4D8" stroke-width="8" stroke-dasharray="14 8" stroke-linecap="round"/>
+      <polygon points="328,116 308,98 312,126" fill="#00B4D8" stroke="#1B1624" stroke-width="3"/>
+      <!-- Frantic arms -->
+      <path d="M115,240 C55,210 45,155 72,135" fill="none" stroke="#90E0EF" stroke-width="18" stroke-linecap="round"/>
+      <path d="M115,240 C55,210 45,155 72,135" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
+      <path d="M245,240 C305,210 315,155 288,135" fill="none" stroke="#90E0EF" stroke-width="18" stroke-linecap="round"/>
+      <path d="M245,240 C305,210 315,155 288,135" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round"/>
+      <path d="M115,295 C55,315 58,365 95,380" fill="none" stroke="#48CAE4" stroke-width="16" stroke-linecap="round"/>
+      <path d="M245,295 C305,315 302,365 265,380" fill="none" stroke="#48CAE4" stroke-width="16" stroke-linecap="round"/>
+      <!-- Antenna -->
+      <line x1="180" y1="88" x2="180" y2="128" stroke="#1B1624" stroke-width="7"/>
+      <circle cx="180" cy="78" r="14" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
+      <!-- Robot Head -->
+      <rect x="108" y="122" width="144" height="106" rx="22" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <rect x="124" y="138" width="112" height="58" rx="12" fill="#1D3557" stroke="#1B1624" stroke-width="4"/>
+      <!-- Spiral stressed eyes -->
+      <circle cx="154" cy="167" r="16" fill="#FFB703" stroke="#1B1624" stroke-width="4"/>
+      <circle cx="154" cy="167" r="7" fill="#1B1624"/>
+      <circle cx="206" cy="167" r="16" fill="#FFB703" stroke="#1B1624" stroke-width="4"/>
+      <circle cx="206" cy="167" r="7" fill="#1B1624"/>
+      <!-- Zigzag mouth -->
+      <polyline points="142,211 154,203 166,214 178,203 190,214 202,203 216,211" fill="none" stroke="#1B1624" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Sweat drops -->
+      <path d="M268,128 Q284,152 268,162 Q252,152 268,128 Z" fill="#48CAE4" stroke="#1B1624" stroke-width="4"/>
+      <path d="M88,150 Q100,168 88,176 Q76,168 88,150 Z" fill="#48CAE4" stroke="#1B1624" stroke-width="4"/>
+      <!-- Body -->
+      <rect x="116" y="236" width="128" height="114" rx="18" fill="#2A9D8F" stroke="#1B1624" stroke-width="6"/>
+      <rect x="138" y="256" width="84" height="52" rx="8" fill="#FFF4DC" stroke="#1B1624" stroke-width="4"/>
+      <!-- Spinning wheel on chest -->
+      <circle cx="180" cy="282" r="16" fill="none" stroke="#E63946" stroke-width="6" stroke-dasharray="28 16"/>
+      <!-- Desk + keyboard + mouse -->
+      <rect x="46" y="366" width="268" height="72" rx="14" fill="#6D4C3D" stroke="#1B1624" stroke-width="6"/>
+      <rect x="78" y="382" width="154" height="36" rx="7" fill="#E9ECEF" stroke="#1B1624" stroke-width="4"/>
+      <ellipse cx="268" cy="400" rx="22" ry="15" fill="#FFB703" stroke="#1B1624" stroke-width="4"/>
+      <path d="M56,69 Q56,82 69,82 Q56,82 56,95 Q56,82 43,82 Q56,82 56,69 Z" fill="#FFF4DC" stroke="#1B1624" stroke-width="2"/><path d="M308,275 Q308,290 323,290 Q308,290 308,305 Q308,290 293,290 Q308,290 308,275 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

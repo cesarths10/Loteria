@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_05" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A1E7A"/>
+      <stop offset="100%" stop-color="#24124A"/>
+    </linearGradient>
+    <pattern id="dots_05" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_05)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#FFB703" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#FFB703" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_05)"/>
+  
+      <!-- Mechanical Brain top -->
+      <g transform="translate(180,148)">
+        <circle cx="-38" cy="-8" r="46" fill="#FF758F" stroke="#1B1624" stroke-width="6"/>
+        <circle cx="38" cy="-8" r="46" fill="#FF758F" stroke="#1B1624" stroke-width="6"/>
+        <circle cx="0" cy="-32" r="42" fill="#FF8FA3" stroke="#1B1624" stroke-width="6"/>
+        <ellipse cx="0" cy="18" rx="68" ry="38" fill="#FF758F" stroke="#1B1624" stroke-width="6"/>
+        <path d="M-46,-16 Q-20,-34 -6,-10 Q-26,12 -42,4" fill="none" stroke="#1B1624" stroke-width="4"/>
+        <path d="M46,-16 Q20,-34 6,-10 Q26,12 42,4" fill="none" stroke="#1B1624" stroke-width="4"/>
+        <circle cx="0" cy="-4" r="20" fill="#FFB703" stroke="#1B1624" stroke-width="5"/>
+        <circle cx="0" cy="-4" r="8" fill="#00F5D4" stroke="#1B1624" stroke-width="3"/>
+      </g>
+      <!-- Magic Cyan Lightning Bolts -->
+      <polygon points="180,200 156,248 178,248 164,296 208,236 184,236" fill="#00F5D4" stroke="#1B1624" stroke-width="4"/>
+      <!-- Unfurling Golden Scroll -->
+      <rect x="64" y="294" width="232" height="120" rx="14" fill="#FFF4DC" stroke="#1B1624" stroke-width="6"/>
+      <rect x="44" y="282" width="272" height="28" rx="14" fill="#FFB703" stroke="#1B1624" stroke-width="6"/>
+      <rect x="44" y="398" width="272" height="28" rx="14" fill="#FFB703" stroke="#1B1624" stroke-width="6"/>
+      <!-- Symbolic rune waves (no text) -->
+      <line x1="94" y1="332" x2="266" y2="332" stroke="#9B5DE5" stroke-width="8" stroke-linecap="round"/>
+      <line x1="94" y1="356" x2="230" y2="356" stroke="#2EC4B6" stroke-width="8" stroke-linecap="round"/>
+      <line x1="94" y1="380" x2="250" y2="380" stroke="#F77F00" stroke-width="8" stroke-linecap="round"/>
+      <path d="M58,76 Q58,92 74,92 Q58,92 58,108 Q58,92 42,92 Q58,92 58,76 Z" fill="#FFB703" stroke="#1B1624" stroke-width="2"/><path d="M306,90 Q306,108 324,108 Q306,108 306,126 Q306,108 288,108 Q306,108 306,90 Z" fill="#00F5D4" stroke="#1B1624" stroke-width="2"/><path d="M70,228 Q70,242 84,242 Q70,242 70,256 Q70,242 56,242 Q70,242 70,228 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M295,229 Q295,244 310,244 Q295,244 295,259 Q295,244 280,244 Q295,244 295,229 Z" fill="#FF758F" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>

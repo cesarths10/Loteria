@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="bg_18" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#2D6A4F"/>
+    </linearGradient>
+    <pattern id="dots_18" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#1B1624" opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg_18)"/>
+  <polygon points="180.0,225.0 520.0,225.0 515.2,281.7" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 499.5,341.3 475.6,392.9" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 440.5,443.5 400.4,483.9" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 350.0,519.4 298.5,543.7" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 239.0,559.8 182.4,565.0" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 121.0,559.8 65.9,545.3" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 10.0,519.4 -36.7,487.0" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 -80.5,443.5 -113.3,397.1" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 -139.5,341.3 -154.4,286.4" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 -160.0,225.0 -155.2,168.3" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 -139.5,108.7 -115.6,57.1" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 -80.5,6.5 -40.4,-33.9" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 10.0,-69.4 61.5,-93.7" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 121.0,-109.8 177.6,-115.0" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 239.0,-109.8 294.1,-95.3" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 350.0,-69.4 396.7,-37.0" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 440.5,6.5 473.3,52.9" fill="#95D5B2" opacity="0.32"/><polygon points="180.0,225.0 499.5,108.7 514.4,163.6" fill="#95D5B2" opacity="0.32"/>
+  <rect width="360" height="480" fill="url(#dots_18)"/>
+  
+      <!-- Main straight boring gray road going left -->
+      <polygon points="16,480 96,480 144,240 112,240" fill="#ADB5BD" stroke="#1B1624" stroke-width="5"/>
+      <!-- Sparkling golden side trail going right -->
+      <path d="M108,480 C150,390 250,375 266,274" fill="none" stroke="#FFB703" stroke-width="34" stroke-linecap="round"/>
+      <path d="M108,480 C150,390 250,375 266,274" fill="none" stroke="#1B1624" stroke-width="5" stroke-dasharray="10 10"/>
+      <!-- Giant Floating Golden Exclamation Mark Quest Marker -->
+      <rect x="242" y="54" width="44" height="122" rx="22" fill="#FFB703" stroke="#1B1624" stroke-width="6"/>
+      <circle cx="264" cy="212" r="24" fill="#FFB703" stroke="#1B1624" stroke-width="6"/>
+      <!-- Adventurer in hoodie + backpack + glowing sword -->
+      <circle cx="154" cy="256" r="34" fill="#F4C095" stroke="#1B1624" stroke-width="6"/>
+      <path d="M122,250 C124,210 186,210 190,248 Z" fill="#E63946" stroke="#1B1624" stroke-width="5"/>
+      <!-- Backpack -->
+      <rect x="92" y="294" width="44" height="72" rx="14" fill="#BC4749" stroke="#1B1624" stroke-width="5"/>
+      <!-- Tunic/Hoodie -->
+      <rect x="122" y="290" width="66" height="84" rx="18" fill="#00B4D8" stroke="#1B1624" stroke-width="6"/>
+      <!-- Legs striding toward quest -->
+      <line x1="142" y1="374" x2="124" y2="438" stroke="#1B1624" stroke-width="14" stroke-linecap="round"/>
+      <line x1="170" y1="374" x2="200" y2="434" stroke="#1B1624" stroke-width="14" stroke-linecap="round"/>
+      <!-- Glowing sword -->
+      <line x1="194" y1="318" x2="246" y2="262" stroke="#90E0EF" stroke-width="14" stroke-linecap="round"/>
+      <line x1="194" y1="318" x2="246" y2="262" stroke="#1B1624" stroke-width="4" stroke-linecap="round"/>
+      <path d="M196,70 Q196,86 212,86 Q196,86 196,102 Q196,86 180,86 Q196,86 196,70 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M318,111 Q318,128 335,128 Q318,128 318,145 Q318,128 301,128 Q318,128 318,111 Z" fill="#FFE66D" stroke="#1B1624" stroke-width="2"/><path d="M64,144 Q64,158 78,158 Q64,158 64,172 Q64,158 50,158 Q64,158 64,144 Z" fill="#95D5B2" stroke="#1B1624" stroke-width="2"/>
+    
+</svg>
